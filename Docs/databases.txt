@@ -1,0 +1,8 @@
+Databases are organized collections of structured information or data.
+SQL is a language used to query and manipulate relational databases.
+NoSQL databases provide flexible schemas for unstructured data storage.
+Indexing improves the speed of data retrieval operations in databases.
+Transactions ensure data integrity by grouping operations atomically.
+Database normalization reduces redundancy and improves data organization.
+Cloud databases offer scalable storage solutions without physical hardware.
+Backup and recovery strategies are critical for protecting important data.

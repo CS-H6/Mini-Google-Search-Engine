@@ -1,0 +1,8 @@
+Statistics is the science of collecting, analyzing, and interpreting data sets.
+Mean, median, and mode are measures of central tendency in a data set.
+Standard deviation measures how spread out values are from the average.
+Probability theory underpins statistical reasoning and predictive modeling.
+Sampling methods determine how representative a selected group is of a population.
+Correlation measures the relationship between two variables in a dataset.
+Regression analysis is used to predict outcomes based on observed data patterns.
+Data visualization makes complex statistical information easier to understand.

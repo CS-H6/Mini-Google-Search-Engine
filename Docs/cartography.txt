@@ -1,0 +1,8 @@
+Cartography is the art and science of creating maps of geographic areas.
+Ancient maps reflected both knowledge and the cultural worldview of their creators.
+Modern digital maps use satellite imagery and GPS data for precise accuracy.
+Topographic maps use contour lines to represent the elevation of terrain features.
+Map projections determine how a spherical Earth is represented on a flat surface.
+Geographic information systems process spatial data to create detailed digital maps.
+Maps are powerful tools for navigation, planning, and understanding spatial relationships.
+The Mercator projection distorts the size of landmasses, making polar regions appear larger.

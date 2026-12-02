@@ -1,0 +1,8 @@
+Robotics is the field that involves designing, building, and programming robots.
+Industrial robots automate repetitive tasks in manufacturing and production lines.
+Autonomous robots can navigate and make decisions without human intervention.
+Artificial intelligence enables robots to learn from experience and adapt.
+Medical robots assist surgeons in performing complex and minimally invasive procedures.
+Drones are unmanned aerial robots used in delivery, photography, and surveillance.
+Robot programming requires expertise in mechanics, electronics, and software.
+The future of robotics includes collaborative robots that work alongside humans.

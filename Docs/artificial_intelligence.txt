@@ -1,0 +1,8 @@
+Artificial intelligence enables machines to perform tasks that require human-like thinking.
+Machine learning is a subset of AI that allows systems to learn from data automatically.
+Neural networks are computing systems loosely inspired by the human brain's structure.
+Natural language processing enables computers to understand and generate human language.
+Computer vision allows machines to interpret and understand visual information from images.
+AI applications include healthcare diagnosis, autonomous vehicles, and recommendation systems.
+Ethics in artificial intelligence addresses bias, privacy, and accountability in AI systems.
+The rapid advancement of AI is transforming industries and reshaping the future of work.

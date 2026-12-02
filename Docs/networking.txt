@@ -1,0 +1,8 @@
+Computer networking allows devices to communicate and share resources together.
+The internet is a global network connecting billions of devices worldwide.
+IP addresses uniquely identify devices on a network for communication purposes.
+Firewalls protect networks from unauthorized access and potential security threats.
+Bandwidth determines how much data can be transmitted through a network connection.
+DNS translates human-readable domain names into machine-readable IP addresses.
+Wi-Fi enables wireless networking using radio waves to transmit data efficiently.
+Network latency refers to the delay in data transmission between connected devices.
