@@ -1,0 +1,8 @@
+Genetics is the branch of biology that studies heredity and genetic variation.
+Genes are segments of DNA that encode instructions for building proteins in cells.
+Mutations are changes in DNA sequences that can have various effects on organisms.
+The Human Genome Project mapped all genes in human DNA between 1990 and 2003.
+Genetic testing can identify inherited conditions and assess disease risks.
+CRISPR gene editing technology allows precise modifications to DNA sequences.
+Dominant and recessive traits determine how genetic characteristics are inherited.
+Epigenetics studies how environment influences gene expression without changing DNA.

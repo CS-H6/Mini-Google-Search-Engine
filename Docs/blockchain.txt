@@ -1,0 +1,8 @@
+Blockchain is a distributed ledger technology that records transactions securely.
+Each block in a blockchain contains data, a timestamp, and a cryptographic hash.
+Decentralization means no single entity controls a blockchain network's records.
+Cryptocurrencies like Bitcoin use blockchain to enable peer-to-peer transactions.
+Smart contracts automatically execute agreements when predefined conditions are met.
+Blockchain technology has applications beyond finance in supply chain and healthcare.
+The energy consumption of some blockchain networks is a significant environmental concern.
+Non-fungible tokens use blockchain to establish unique ownership of digital assets.

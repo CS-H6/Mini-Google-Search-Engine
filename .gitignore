@@ -1,0 +1,17 @@
+# Build artifacts / local binaries
+*.exe
+cpp_web_server*.exe
+server.exe
+test_*.exe
+c++_debug.log
+
+# Runtime data and secrets (users.json, search history)
+data/
+
+# Large OCR assets not used by the app (frontend uses Tesseract.js CDN)
+tesseract-ocr/
+
+# OS / editor noise
+.vscode/
+Thumbs.db
+.DS_Store

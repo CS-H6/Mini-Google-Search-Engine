@@ -1,0 +1,8 @@
+Cybersecurity protects computer systems and networks from digital attacks and breaches.
+Phishing attacks trick users into revealing sensitive information through deceptive messages.
+Encryption converts data into a coded format to prevent unauthorized access.
+Firewalls monitor and control incoming and outgoing network traffic based on rules.
+Two-factor authentication adds an extra layer of security beyond just a password.
+Ransomware encrypts victims' files and demands payment to restore access to them.
+Regular software updates patch vulnerabilities that cybercriminals try to exploit.
+Cybersecurity awareness training helps employees recognize and avoid common threats.

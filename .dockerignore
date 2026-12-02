@@ -1,0 +1,9 @@
+*.exe
+cpp_web_server_new.exe
+cpp_web_server_dbg.exe
+cpp_web_server_web.exe
+server.exe
+data/
+tesseract-ocr/
+.git/
+*.md

@@ -1,0 +1,9 @@
+services:
+  search-engine:
+    build: .
+    ports:
+      - "8124:8124"
+    volumes:
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+    restart: unless-stopped

@@ -1,0 +1,8 @@
+Data science combines statistics, programming, and domain knowledge to extract insights.
+Machine learning algorithms learn patterns from data to make predictions automatically.
+Data cleaning is often the most time-consuming step in any data science project.
+Visualization tools help communicate complex data findings to non-technical audiences.
+Big data refers to datasets so large they require specialized tools for processing.
+Feature engineering involves selecting and transforming variables for machine learning.
+Python and R are the most commonly used programming languages in data science.
+Ethical data science requires careful attention to bias, privacy, and fairness.
