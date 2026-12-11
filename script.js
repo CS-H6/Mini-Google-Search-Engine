@@ -271,7 +271,10 @@ async function performSearch() {
 
 async function performWebSearch() {
   const query = searchInput.value.trim();
-  if (!query) return;
+  if (!query) {
+    showNotification("Enter a search query first", "info");
+    return;
+  }
   hideSuggestions();
   showLoading();
   try {
@@ -281,11 +284,14 @@ async function performWebSearch() {
       body: JSON.stringify({ query: query, limit: 10 }),
     });
     const data = await response.json();
+    if (!response.ok) {
+      throw new Error(data.error || "Web search failed");
+    }
     displayWebResults(data);
     if (isLoggedIn) addToSearchHistory(query);
   } catch (error) {
     console.error("Web search error:", error);
-    displayError("Web search failed. Please try again.");
+    displayError("Failed to perform web search. Please try again.");
   } finally {
     hideLoading();
   }
@@ -1232,7 +1238,14 @@ function escapeRegex(string) {
 
 function displayError(message) {
   if (!resultsContainer) return;
-  resultsContainer.innerHTML = `<div class="no-results"><i class="fas fa-exclamation-triangle fa-3x"></i><h3>Search Error</h3><p>${message}</p></div>`;
+  const imageResults = document.getElementById("imageSearchResults");
+  if (imageResults) imageResults.style.display = "none";
+  if (resultsSection) {
+    resultsSection.style.display = "block";
+    resultsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  if (resultsCount) resultsCount.textContent = "";
+  resultsContainer.innerHTML = `<div class="no-results"><i class="fas fa-exclamation-triangle fa-3x"></i><h3>Search Error</h3><p>${escapeHtml(message)}</p></div>`;
 }
 
 function showNotification(message, type = "info") {

@@ -2564,16 +2564,23 @@ private:
         if (rss)
             command += " --data-urlencode \"format=rss\"";
         command += " --data-urlencode \"count=" + to_string(limit) + "\"";
-        FILE *pipe = POPEN(command.c_str(), "rb");
-        if (!pipe)
-            return "";
-        string output;
-        char buffer[8192];
-        size_t n;
-        while ((n = fread(buffer, 1, sizeof(buffer), pipe)) > 0)
-            output.append(buffer, n);
-        PCLOSE(pipe);
-        return output;
+        for (int attempt = 0; attempt < 3; attempt++)
+        {
+            FILE *pipe = POPEN(command.c_str(), "rb");
+            if (!pipe)
+                return "";
+            string output;
+            char buffer[8192];
+            size_t n;
+            while ((n = fread(buffer, 1, sizeof(buffer), pipe)) > 0)
+                output.append(buffer, n);
+            PCLOSE(pipe);
+            if (!output.empty())
+                return output;
+            if (attempt + 1 < 3)
+                this_thread::sleep_for(chrono::milliseconds(300));
+        }
+        return "";
     }
 
 public:
