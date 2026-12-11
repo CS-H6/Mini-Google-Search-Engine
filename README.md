@@ -2,6 +2,10 @@
 
 A local search application built with C++ and a browser-based HTML, CSS, and JavaScript interface. It indexes documents in `Docs/` and serves the search page and API from one C++ web server.
 
+## Live demo
+
+Deployed on Render: https://mini-google-search-engine-udry.onrender.com
+
 ## Features
 
 - Search local `.txt`, `.md`, `.html`, and `.htm` documents.
